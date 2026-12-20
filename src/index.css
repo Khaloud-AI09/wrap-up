@@ -15,12 +15,13 @@
 
 @layer components {
   .glass-card {
-    background: rgba(255, 255, 255, 0.68);
-    backdrop-filter: blur(18px);
-    -webkit-backdrop-filter: blur(18px);
-    border: 1px solid rgba(255, 255, 255, 0.85);
-    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.05);
-  }
+  background: rgba(255, 255, 255, 0.62);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.85);
+  box-shadow: 0 10px 30px rgba(46, 68, 71, 0.08);
+}
+
 
   .glass-card-strong {
     background: rgba(255, 255, 255, 0.78);
